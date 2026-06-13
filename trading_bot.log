@@ -1,0 +1,40 @@
+2026-06-12 21:23:07,612 | INFO | trading_bot | Initializing Binance Futures Testnet client...
+2026-06-12 21:23:09,344 | INFO | trading_bot | Successfully connected to Binance Futures Testnet.
+2026-06-12 21:23:09,344 | INFO | trading_bot | Preparing to place MARKET BUY order for 0.01 BTCUSDT
+2026-06-12 21:23:09,344 | INFO | trading_bot | Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-12 21:23:09,923 | ERROR | trading_bot | Binance API Error placing order: Status Code=401, Message=Invalid API-key, IP, or permissions for action
+2026-06-12 21:27:47,118 | INFO | trading_bot | Initializing Binance Futures Testnet client...
+2026-06-12 21:27:48,988 | INFO | trading_bot | Successfully connected to Binance Futures Testnet.
+2026-06-12 21:27:48,988 | INFO | trading_bot | Preparing to place MARKET BUY order for 0.01 BTCUSDT
+2026-06-12 21:27:48,988 | INFO | trading_bot | Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-12 21:27:49,186 | ERROR | trading_bot | Binance API Error placing order: Status Code=401, Message=Invalid API-key, IP, or permissions for action
+2026-06-12 21:28:41,223 | INFO | trading_bot | Initializing Binance Futures Testnet client...
+2026-06-12 21:28:42,567 | INFO | trading_bot | Successfully connected to Binance Futures Testnet.
+2026-06-12 21:28:42,567 | INFO | trading_bot | Preparing to place MARKET BUY order for 0.01 BTCUSDT
+2026-06-12 21:28:42,567 | INFO | trading_bot | Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-12 21:28:42,748 | ERROR | trading_bot | Binance API Error placing order: Status Code=401, Message=Invalid API-key, IP, or permissions for action
+2026-06-12 21:37:50,621 | INFO | trading_bot | Initializing Binance Futures Testnet client...
+2026-06-12 21:37:52,537 | INFO | trading_bot | Successfully connected to Binance Futures Testnet.
+2026-06-12 21:37:52,537 | INFO | trading_bot | Preparing to place MARKET BUY order for 0.01 BTCUSDT
+2026-06-12 21:37:52,537 | INFO | trading_bot | Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-12 21:37:53,053 | ERROR | trading_bot | Binance API Error placing order: Status Code=401, Message=Invalid API-key, IP, or permissions for action
+2026-06-12 21:50:15,627 | INFO | trading_bot | Initializing Binance Futures Testnet client...
+2026-06-12 21:50:17,394 | INFO | trading_bot | Successfully connected to Binance Futures Testnet.
+2026-06-12 21:50:17,395 | INFO | trading_bot | Preparing to place MARKET BUY order for 0.01 BTCUSDT
+2026-06-12 21:50:17,395 | INFO | trading_bot | Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-12 21:50:17,593 | ERROR | trading_bot | Binance API Error placing order: Status Code=401, Message=Invalid API-key, IP, or permissions for action
+2026-06-12 21:54:40,175 | INFO | trading_bot | Initializing Binance Futures Testnet client...
+2026-06-12 21:54:43,308 | INFO | trading_bot | Successfully connected to Binance Futures Testnet.
+2026-06-12 21:54:43,308 | INFO | trading_bot | Preparing to place MARKET BUY order for 0.01 BTCUSDT
+2026-06-12 21:54:43,308 | INFO | trading_bot | Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-12 21:54:43,510 | ERROR | trading_bot | Binance API Error placing order: Status Code=401, Message=Invalid API-key, IP, or permissions for action
+2026-06-12 22:01:49,753 | INFO | trading_bot | Initializing Binance Futures Testnet client...
+2026-06-12 22:01:51,708 | INFO | trading_bot | Successfully connected to Binance Futures Testnet.
+2026-06-12 22:01:51,708 | INFO | trading_bot | Preparing to place MARKET BUY order for 0.01 BTCUSDT
+2026-06-12 22:01:51,708 | INFO | trading_bot | Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-12 22:01:51,940 | ERROR | trading_bot | Binance API Error placing order: Status Code=401, Message=Invalid API-key, IP, or permissions for action
+2026-06-12 22:03:51,544 | INFO | trading_bot | Initializing Binance Futures Testnet client...
+2026-06-12 22:03:53,384 | INFO | trading_bot | Successfully connected to Binance Futures Testnet.
+2026-06-12 22:03:53,384 | INFO | trading_bot | Preparing to place MARKET BUY order for 0.01 BTCUSDT
+2026-06-12 22:03:53,384 | INFO | trading_bot | Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-12 22:03:54,048 | ERROR | trading_bot | Binance API Error placing order: Status Code=401, Message=Invalid API-key, IP, or permissions for action
